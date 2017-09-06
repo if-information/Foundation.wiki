@@ -9,10 +9,10 @@
     color: white; /* White text */
     padding: 10px 24px; /* Some padding */
     cursor: pointer; /* Pointer/hand icon */
-    float: left; /* Float the buttons side by side */
+    float: left; /* 浮动 */
 }
 
-/* Clear floats (clearfix hack) */
+/* 清除浮动 (clearfix hack) */
 .btn-group:after {
     content: "";
     clear: both;
