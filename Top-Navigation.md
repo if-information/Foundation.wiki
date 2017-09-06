@@ -1,5 +1,12 @@
+### Reference
+* [CSS display](https://developer.mozilla.org/zh-CN/docs/Web/CSS/display)
+* [CSS overflow](https://developer.mozilla.org/zh-CN/docs/Web/CSS/overflow)
+* [CSS float](https://developer.mozilla.org/zh-CN/docs/CSS/float)
+* [CSS 伪类](https://developer.mozilla.org/zh-CN/docs/Web/CSS/Pseudo-classes)
+* [CSS :hover](https://developer.mozilla.org/zh-CN/docs/Web/CSS/:hover)
 
-#### Code
+
+### Code
 ```html
 
 <!DOCTYPE html>
@@ -12,14 +19,16 @@ body {
 margin:0;
 }
 
+/* 获取属于topnav类的所有元素 */
 .topnav {
-  overflow: hidden;
+  overflow: hidden; /* 清除浮动 */
   background-color: #333;
 }
 
+/* 获取属于topnav类的元素里面的所有a子元素 */
 .topnav a {
-  float: left;
-  display: block;
+  float: left;    /* 浮动 */
+  display: block; /* 成为块元素盒 */
   color: #f2f2f2;
   text-align: center;
   padding: 14px 16px;
@@ -27,11 +36,13 @@ margin:0;
   font-size: 17px;
 }
 
+/* 获取属于topnav类的元素里面的所有a子元素的鼠标悬停状态 */
 .topnav a:hover {
   background-color: #ddd;
   color: black;
 }
 
+/* 获取属于topnav类的元素里面的所有a子元素, 同时这些a元素属于active类 */
 .topnav a.active {
     background-color: #4CAF50;
     color: white;
