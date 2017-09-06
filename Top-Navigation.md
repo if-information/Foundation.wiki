@@ -5,8 +5,12 @@
 <!DOCTYPE html>
 <html>
 <head>
+<meta charset="UTF-8">
+<title>Top Navigation</title>
 <style>
-body {margin:0;}
+body {
+margin:0;
+}
 
 .topnav {
   overflow: hidden;
