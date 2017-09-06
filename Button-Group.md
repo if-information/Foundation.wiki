@@ -1,4 +1,10 @@
-#### Code
+### Reference
+* [CSS cursor](https://developer.mozilla.org/zh-CN/docs/Web/CSS/cursor)
+* [CSS :not](https://developer.mozilla.org/zh-CN/docs/Web/CSS/:not)
+* [CSS :last-child](https://developer.mozilla.org/zh-CN/docs/Web/CSS/:last-child)
+***
+
+### Code
 ```html
 <!Doctype html>
 <html>
@@ -12,7 +18,7 @@
     float: left; /* Float the buttons side by side */
 }
 
-/* Clear floats (clearfix hack) */
+/* 清除浮动 (clearfix hack) */
 .btn-group:after {
     content: "";
     clear: both;
