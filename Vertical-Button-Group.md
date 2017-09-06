@@ -10,7 +10,7 @@
     padding: 10px 24px; /* Some padding */
     cursor: pointer; /* Pointer/hand icon */
     width: 50%; /* Set a width if needed */
-    display: block; /* Make the buttons appear below each other */
+    display: block; /* 呈现块元素盒子 */
 }
 
 .btn-group button:not(:last-child) {
