@@ -9,3 +9,4 @@
 * [Pagination](https://github.com/if-information/basic/wiki/Pagination)
 * [Button Group](https://github.com/if-information/basic/wiki/Button-Group)
 * [Justified Button Group](https://github.com/if-information/basic/wiki/Justified-Button-Group)
+* [Vertical Button Group](https://github.com/if-information/basic/wiki/Vertical-Button-Group)
