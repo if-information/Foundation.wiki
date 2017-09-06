@@ -6,3 +6,4 @@
 * [W1D5](https://github.com/if-information/basic/wiki/w1d5)
 #### How To
 * [Top Navigation](https://github.com/if-information/basic/wiki/Top-Navigation)
+* [Pagination](https://github.com/if-information/basic/wiki/Pagination)
