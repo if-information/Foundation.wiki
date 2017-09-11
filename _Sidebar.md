@@ -11,3 +11,4 @@
 * [Justified Button Group](https://github.com/if-information/basic/wiki/Justified-Button-Group)
 * [Vertical Button Group](https://github.com/if-information/basic/wiki/Vertical-Button-Group)
 * [Alert Buttons](https://github.com/if-information/basic/wiki/Alert-Buttons)
+* [Skill Bar](https://github.com/if-information/basic/wiki/Skill-Bar)
