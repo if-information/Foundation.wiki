@@ -1,3 +1,7 @@
+![](https://github.com/if-information/basic/blob/master/images_wiki/skill_bar.png?raw=true)
+
+[Source Code](https://www.w3schools.com/howto/howto_css_skill_bar.asp)
+
 #### Reference
 * [CSS box-sizing](https://developer.mozilla.org/zh-CN/docs/Web/CSS/box-sizing)
 
