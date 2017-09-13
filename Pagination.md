@@ -1,7 +1,10 @@
+![](https://github.com/if-information/basic/blob/master/images_wiki/pagination.gif?raw=true)
+
+[Source Code](https://www.w3schools.com/howto/howto_css_pagination.asp)
+
 ### Reference
 * [CSS transitions](https://developer.mozilla.org/zh-CN/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions)
 
-***
 ### Code
 ```html
 <!DOCTYPE html>
