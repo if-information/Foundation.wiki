@@ -1,8 +1,11 @@
+![](https://github.com/if-information/basic/blob/master/images_wiki/button_group.gif?raw=true)
+
+[Source Code](https://www.w3schools.com/howto/howto_css_button_group.asp)
+
 ### Reference
 * [CSS cursor](https://developer.mozilla.org/zh-CN/docs/Web/CSS/cursor)
 * [CSS :not](https://developer.mozilla.org/zh-CN/docs/Web/CSS/:not)
 * [CSS :last-child](https://developer.mozilla.org/zh-CN/docs/Web/CSS/:last-child)
-***
 
 ### Code
 ```html
