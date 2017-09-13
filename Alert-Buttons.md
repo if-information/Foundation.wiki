@@ -1,3 +1,7 @@
+![](https://github.com/if-information/basic/blob/master/images_wiki/alert_buttons.gif?raw=true)
+
+[Source Code](https://www.w3schools.com/howto/howto_css_alert_buttons.asp)
+
 #### Code
 ```html
 <!DOCTYPE html>
