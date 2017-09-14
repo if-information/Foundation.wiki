@@ -7,7 +7,7 @@
 * `cursor` 特性使用.
 * `button` 使用float布局, 使用 `:after` 清除布局.
 * `:not` 伪类使用.
-# `:last-child` 伪类使用.
+* `:last-child` 伪类使用.
 
 ### Reference
 * [CSS cursor](https://developer.mozilla.org/zh-CN/docs/Web/CSS/cursor)
