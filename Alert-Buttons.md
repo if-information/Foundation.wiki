@@ -1,8 +1,13 @@
+### Demo
 ![](https://github.com/if-information/basic/blob/master/images_wiki/alert_buttons.gif?raw=true)
 
-[Source Code](https://www.w3schools.com/howto/howto_css_alert_buttons.asp)
+[w3schools链接](https://www.w3schools.com/howto/howto_css_alert_buttons.asp)
 
-#### Code
+### Bullet Points
+* `button` 自带的 `border` 样式会影响自定义样式. 建议取消默认的 `broder` 样式.
+* 将共性的样式放入一个类中, 提高重用.
+
+### Code
 ```html
 <!DOCTYPE html>
 <html>
