@@ -5,8 +5,3 @@
 * 基础强化阶段是以需求为导向, 通过各个Demo来掌握和理解知识点.  
 * How To 系列教程将通过分析不同的Demo理解和掌握基本知识点. 
 
-请点击下面链接, 进入不同的阶段完成任务.
-* [HTML](https://github.com/if-information/basic/wiki/html)
-* [CSS](https://github.com/if-information/basic/wiki/css)
-* [JavaScript](https://github.com/if-information/basic/javascript)
-
