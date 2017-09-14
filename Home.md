@@ -8,3 +8,5 @@
 * [HTML](https://github.com/if-information/basic/wiki/html)
 * [CSS](https://github.com/if-information/basic/wiki/css)
 * [JavaScript](https://github.com/if-information/basic/javascript)
+
+[![](https://github.com/if-information/basic/blob/master/images_wiki/alert_buttons.gif?raw=true)](https://github.com/if-information/basic/wiki/Alert-Buttons)
