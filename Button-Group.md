@@ -1,6 +1,13 @@
+### Demo
 ![](https://github.com/if-information/basic/blob/master/images_wiki/button_group.gif?raw=true)
 
-[Source Code](https://www.w3schools.com/howto/howto_css_button_group.asp)
+[w3schools链接](https://www.w3schools.com/howto/howto_css_button_group.asp)
+
+### Bullet Points
+* `cursor` 特性使用.
+* `button` 使用float布局, 使用 `:after` 清除布局.
+* `:not` 伪类使用.
+# `:last-child` 伪类使用.
 
 ### Reference
 * [CSS cursor](https://developer.mozilla.org/zh-CN/docs/Web/CSS/cursor)
@@ -29,7 +36,7 @@
 }
 
 .btn-group button:not(:last-child) {
-    border-right: none; /* Prevent double borders */
+    border-right: none; /* 避免双边框 */
 }
 
 /* Add a background color on hover */
