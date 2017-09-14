@@ -3,7 +3,11 @@
 
 [w3schools链接](https://www.w3schools.com/howto/howto_js_topnav.asp)
 
-### Buttle Points
+### Bullet Points
+* 导航栏中的 `a` 元素进行了浮动布局, 使用 `overflow: hidden` 清除浮动.
+* `a` 元素设置为 `block` 元素, 保证内边距正常显示.
+* `:hover` 伪类的使用.
+
 
 ### Reference
 * [CSS display](https://developer.mozilla.org/zh-CN/docs/Web/CSS/display)
