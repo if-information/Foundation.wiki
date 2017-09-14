@@ -1,6 +1,6 @@
 ![](https://github.com/if-information/basic/blob/master/images_wiki/topnavigation.gif?raw=true)
 
-[Source Code](https://www.w3schools.com/howto/howto_js_topnav.asp)
+[网站链接](https://www.w3schools.com/howto/howto_js_topnav.asp)
 
 ### Reference
 * [CSS display](https://developer.mozilla.org/zh-CN/docs/Web/CSS/display)
