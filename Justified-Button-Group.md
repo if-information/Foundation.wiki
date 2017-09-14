@@ -1,8 +1,14 @@
+### Demo
 ![](https://github.com/if-information/basic/blob/master/images_wiki/justified_button_group.gif?raw=true)
 
-[Source Code](https://www.w3schools.com/howto/howto_css_button_group.asp)
+[w3schools链接](https://www.w3schools.com/howto/howto_css_button_group.asp)
 
-#### Code
+### Bullet Points
+* `width` 使用百分比值, 父元素的宽度的百分比, 实现宽度动态变化
+* `button` 使用浮动布局, 使用 `:after` 清除浮动. 
+* `:not` `:last-child` 伪类使用. 
+
+### Code
 ```html
 <!Doctype html>
 <html>
