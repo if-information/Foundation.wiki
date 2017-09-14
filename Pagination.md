@@ -1,6 +1,13 @@
+### Demo
 ![](https://github.com/if-information/basic/blob/master/images_wiki/pagination.gif?raw=true)
 
-[Source Code](https://www.w3schools.com/howto/howto_css_pagination.asp)
+[w3schools链接](https://www.w3schools.com/howto/howto_css_pagination.asp)
+
+### Bullet Points
+* `a` 元素使用浮动布局.
+* `transition` 过渡特性使用.
+* `:not` 伪类的使用.
+* `&laquo;` `&raquo;` 实体字符使用. 
 
 ### Reference
 * [CSS transitions](https://developer.mozilla.org/zh-CN/docs/Web/CSS/CSS_Transitions/Using_CSS_transitions)
