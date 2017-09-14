@@ -1,8 +1,13 @@
+### Demo
 ![](https://github.com/if-information/basic/blob/master/images_wiki/vertical_button_group.gif?raw=true)
 
-[Source Code](https://www.w3schools.com/howto/howto_css_button_group_vertical.asp)
+[w3schools链接](https://www.w3schools.com/howto/howto_css_button_group_vertical.asp)
 
-#### Code
+### Bullet Points
+* `button` 呈现为块元素
+* `:not` `:last-child` 伪类使用
+
+### Code
 ```html
 <!Doctype html>
 <html>
@@ -14,7 +19,7 @@
     padding: 10px 24px; /* Some padding */
     cursor: pointer; /* Pointer/hand icon */
     width: 50%; /* Set a width if needed */
-    display: block; /* 呈现块元素盒子 */
+    display: block; /* 呈现块元素 */
 }
 
 .btn-group button:not(:last-child) {
