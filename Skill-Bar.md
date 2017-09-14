@@ -1,11 +1,16 @@
+### Demo
 ![](https://github.com/if-information/basic/blob/master/images_wiki/skill_bar.png?raw=true)
 
-[Source Code](https://www.w3schools.com/howto/howto_css_skill_bar.asp)
+[w3schools链接](https://www.w3schools.com/howto/howto_css_skill_bar.asp)
 
-#### Reference
+### Bullet Points
+* `box-sizing` 更改盒模型高度和宽度计算方式
+
+
+### Reference
 * [CSS box-sizing](https://developer.mozilla.org/zh-CN/docs/Web/CSS/box-sizing)
 
-#### Code
+### Code
 ```html
 <!DOCTYPE html>
 <html>
